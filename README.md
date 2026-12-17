@@ -7,6 +7,6 @@ Download the builds from **Releases**:
 - macOS: `YupLandIsland3D-macOS.zip` — unzip, right-click the app → Open (unsigned build)
 - Android: `YupLandIsland3D.apk` — install, allow installs from unknown sources
 
-Controls: tap/click a tile to see the route, tap again to walk; tap buildings, trees, rocks and creatures to act. **3D** button (or zoom in past the limit) dives into first person: WASD + mouse, **E** to act.
+Controls: tap/click a tile to see the route, tap again to walk; tap buildings, trees, rocks and creatures to act. The **3D** button dives into first person: WASD to move, Shift to run, Space to jump, **E** to act; the same button returns to the map.
 
 Builds only, no source code.
